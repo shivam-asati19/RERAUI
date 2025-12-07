@@ -1,27 +1,118 @@
 <core:FragmentDefinition
     xmlns="sap.m"
-    xmlns:core="sap.ui.core">
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
     
-    <OverflowToolbar id="appFooter" design="Info">
-        <ToolbarSpacer />
-        <Text 
-            id="copyrightText" 
-            text="© 2025 RERA RAK. All rights reserved." 
-            class="sapUiTinyMarginEnd" />
-        <ToolbarSpacer />
-        <Label 
-            id="versionLabel" 
-            text="Version 1.0.0" 
-            class="sapUiTinyMarginEnd" />
-        <ToolbarSeparator />
-        <Link 
-            id="privacyLink" 
-            text="Privacy Policy" 
-            class="sapUiTinyMarginBeginEnd" />
-        <Link 
-            id="termsLink" 
-            text="Terms of Service" 
-            class="sapUiTinyMarginEnd" />
-    </OverflowToolbar>
-    
+    <VBox class="rakFooter" width="100%">
+        <!-- Top Red Border Line -->
+        <HBox class="rakFooterTopBorder"/>
+        
+        <!-- Main Footer Content with 4 Sections -->
+        <HBox class="rakFooterContent" justifyContent="SpaceBetween" alignItems="Start" wrap="NoWrap">
+            
+            <!-- Section 1: Logo (LEFT) -->
+            <VBox class="rakFooterSection rakFooterLogoSection" alignItems="Start">
+                <Image 
+                    src="./images/Rak-digital-logo.svg"
+                    width="150px"
+                    height="auto"
+                    class="rakLogoImage"
+                    decorative="false"
+                    densityAware="false"
+                    alt="RAK Digital Logo"/>
+            </VBox>
+            
+            <!-- Section 2: Popular Services (LEFT COLUMN) -->
+            <VBox class="rakFooterSection rakFooterServicesLeft" alignItems="Start">
+                <Text text="Popular services" class="rakFooterSectionTitle"/>
+                
+                <VBox class="rakServicesList">
+                    <Link text="An order on a civil petition" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Request to Show POA (primary)" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Environmental Permit" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Photocopy of Documents" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Receipt of passport" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Recreational Fishing License with Boat" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                </VBox>
+            </VBox>
+            
+            <!-- Section 3: Popular Services (RIGHT COLUMN) -->
+            <VBox class="rakFooterSection rakFooterServicesRight" alignItems="Start">
+                <Text text=" " class="rakFooterSectionTitleHidden"/>
+                
+                <VBox class="rakServicesList">
+                    <Link text="An Order on a Civil Petition" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Start New Business" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Renew Business License" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Request to show POA (primary)" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Split land" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                    <Link text="Start New Business" class="rakFooterLink" press="onFooterServiceLinkPress"/>
+                </VBox>
+            </VBox>
+            
+            <!-- Section 4: Service Channels (RIGHT) - FIXED: Use FlexBox with press events -->
+            <VBox class="rakFooterSection rakFooterChannelsSection" alignItems="End">
+                <Text text="Service Channels" class="rakFooterSectionTitle"/>
+                
+                <HBox class="rakServiceChannels">
+                    <!-- Changed from VBox to FlexBox for clickable areas -->
+                    <FlexBox 
+                        alignItems="Center" 
+                        justifyContent="Center"
+                        class="rakChannelIcon" 
+                        press="onFooterChannelIconPress">
+                        <core:Icon 
+                            src="sap-icon://building" 
+                            size="2.5rem"
+                            color="#3d4f5c"/>
+                    </FlexBox>
+                    
+                    <FlexBox 
+                        alignItems="Center" 
+                        justifyContent="Center"
+                        class="rakChannelIcon" 
+                        press="onFooterChannelIconPress">
+                        <core:Icon 
+                            src="sap-icon://customer" 
+                            size="2.5rem"
+                            color="#3d4f5c"/>
+                    </FlexBox>
+                    
+                    <FlexBox 
+                        alignItems="Center" 
+                        justifyContent="Center"
+                        class="rakChannelIcon" 
+                        press="onFooterChannelIconPress">
+                        <core:Icon 
+                            src="sap-icon://group" 
+                            size="2.5rem"
+                            color="#3d4f5c"/>
+                    </FlexBox>
+                </HBox>
+            </VBox>
+        </HBox>
+        
+        <!-- Skyline Illustration Background -->
+        <VBox class="rakSkylineWrapper" width="100%">
+            <Image 
+                src="./images/RakFooterdesign.png"
+                width="100%"
+                height="auto"
+                class="rakSkylineImage"
+                decorative="false"
+                densityAware="false"
+                alt="RAK Skyline Illustration"/>
+        </VBox>
+        
+        <!-- Bottom Bar with Policy Links -->
+        <HBox class="rakFooterBottomBar" justifyContent="Center" alignItems="Center" width="100%">
+            <Link text="Accessibility" class="rakBottomLink" press="onFooterBottomLinkPress"/>
+            <Text text="|" class="rakBottomSeparator"/>
+            <Link text="Privacy policy" class="rakBottomLink" press="onFooterBottomLinkPress"/>
+            <Text text="|" class="rakBottomSeparator"/>
+            <Link text="Terms &amp; Conditions" class="rakBottomLink" press="onFooterBottomLinkPress"/>
+            <Text text="|" class="rakBottomSeparator"/>
+            <Link text="Disclaimer" class="rakBottomLink" press="onFooterBottomLinkPress"/>
+        </HBox>
+    </VBox>
 </core:FragmentDefinition>

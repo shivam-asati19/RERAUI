@@ -1,7 +1,8 @@
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
-    "sap/ui/core/UIComponent"
-], function (Controller, UIComponent) {
+    "sap/ui/core/UIComponent",
+    "sap/m/MessageToast"
+], function (Controller, UIComponent, MessageToast) {
     "use strict";
 
     return Controller.extend("reraui.controller.Main", {
@@ -18,7 +19,6 @@ sap.ui.define([
                 this._model.setProperty("/sideNavigationExpanded", true);
             }
 
-            // Initialize router after view is rendered
             var oRouter = this.getRouter();
             oRouter.attachRouteMatched(this.onRouteMatched, this);
         },
@@ -44,7 +44,6 @@ sap.ui.define([
             var oItem = oEvent.getParameter("item");
             var sKey = oItem.getKey();
             
-            // Get navigation items to find route
             var aNavItems = this._model.getProperty("/navigationItems");
             var oNavItem = aNavItems.find(function(item) {
                 return item.key === sKey;
@@ -56,7 +55,33 @@ sap.ui.define([
         },
 
         onGovernmentServicesPress: function() {
-            sap.m.MessageToast.show("Government Services - Coming Soon");
+            MessageToast.show("Government Services - Coming Soon");
+        },
+
+        // Header Event Handlers
+        onLanguageSwitch: function() {
+            MessageToast.show("Language switch - Coming Soon");
+            // TODO: Implement language switching logic
+        },
+
+        onUserMenuPress: function() {
+            MessageToast.show("User Menu - Coming Soon");
+            // TODO: Implement user menu popover
+        },
+
+        // Footer Event Handlers
+        onFooterServiceLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show("Service: " + sText);
+        },
+
+        onFooterChannelIconPress: function(oEvent) {
+            MessageToast.show("Service Channel Selected");
+        },
+
+        onFooterBottomLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show(sText + " - Coming Soon");
         }
     });
 });

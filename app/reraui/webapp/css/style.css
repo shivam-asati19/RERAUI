@@ -1,1 +1,1195 @@
-/* Enter your custom styles here */
+/* ========================================
+   RERA RAK APPLICATION - MAIN STYLES
+   ======================================== */
+
+/* Ensure proper height for main container */
+.sapTntToolPage .sapTntToolPageMainContent {
+    height: 100%;
+}
+
+/* NavContainer should take full height */
+.sapMNavContainer {
+    height: 100% !important;
+}
+
+/* Ensure pages take full height */
+.sapMPage {
+    height: 100%;
+}
+
+/* ToolPage content area */
+.sapTntToolPageContentWrapper {
+    height: 100%;
+}
+
+/* Application specific styles */
+.sapUiSizeCompact .sapMPage {
+    background-color: #f5f5f5;
+}
+
+
+/* ========================================
+   MY PROJECTS PAGE STYLES - FORCED
+   ======================================== */
+
+/* Header Section - Light Gray Background - FORCED */
+.rakProjectsHeader,
+.rakProjectsHeader .sapUiVBox {
+    background-color: #f5f5f5 !important;
+}
+
+.rakProjectsHeader {
+    padding: 30px 24px 20px 24px !important;
+}
+
+.rakWelcomeLabel,
+.rakWelcomeLabel .sapMLabel {
+    color: #666666 !important;
+    font-size: 14px !important;
+    margin-bottom: 4px !important;
+}
+
+.rakProjectsMainTitle,
+.rakProjectsMainTitle .sapMTitle {
+    color: #1a1a1a !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    margin-bottom: 8px !important;
+}
+
+.rakProjectsSubtitle,
+.rakProjectsSubtitle .sapMText {
+    color: #666666 !important;
+    font-size: 15px !important;
+}
+
+/* Toolbar Section - FORCED Gray Background */
+.rakProjectsToolbar,
+.rakProjectsToolbar .sapMFlexBox {
+    background-color: #f5f5f5 !important;
+    padding: 0 24px 30px 24px !important;
+}
+
+/* Search Container */
+.rakSearchContainer {
+    gap: 12px !important;
+}
+
+/* Search Field - White Background */
+.rakProjectSearch .sapMSFF,
+.rakProjectSearch .sapMSFFB {
+    background-color: #ffffff !important;
+    border: 1px solid #d9d9d9 !important;
+    border-radius: 4px !important;
+}
+
+.rakProjectSearch .sapMSFFI {
+    background-color: #ffffff !important;
+}
+
+/* Filter Button - Blue Text */
+.rakFilterButton,
+.rakFilterButton .sapMBtn {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.rakFilterButton .sapMBtnContent,
+.rakFilterButton .sapMBtnInner .sapMBtnContent {
+    color: #1e72d4 !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+}
+
+.rakFilterButton .sapMBtnIcon {
+    color: #1e72d4 !important;
+    margin-left: 6px !important;
+}
+
+.rakFilterButton:hover {
+    background-color: rgba(30, 114, 212, 0.05) !important;
+}
+
+/* Request New Project Button - Red to Blue Gradient - FORCED */
+.rakRequestProjectButton,
+.rakRequestProjectButton .sapMBtn {
+    background: linear-gradient(90deg, #c1272d 0%, #1e72d4 100%) !important;
+    border: none !important;
+    box-shadow: 0 2px 8px rgba(193, 39, 45, 0.3) !important;
+    height: 42px !important;
+    border-radius: 4px !important;
+    padding: 0 !important;
+}
+
+.rakRequestProjectButton .sapMBtnInner {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 24px !important;
+}
+
+.rakRequestProjectButton .sapMBtnContent,
+.rakRequestProjectButton .sapMBtnInner .sapMBtnContent {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+}
+
+.rakRequestProjectButton .sapMBtnIcon {
+    color: #ffffff !important;
+    font-size: 1.1rem !important;
+}
+
+.rakRequestProjectButton:hover,
+.rakRequestProjectButton:hover .sapMBtn {
+    background: linear-gradient(90deg, #a01f26 0%, #1a5fb8 100%) !important;
+    box-shadow: 0 4px 12px rgba(193, 39, 45, 0.4) !important;
+}
+
+/* Projects Content Area - White Background - FORCED */
+.rakProjectsContent,
+.rakProjectsContent .sapUiVBox {
+    background-color: #ffffff !important;
+    padding: 24px !important;
+    min-height: 500px !important;
+}
+
+/* Projects List */
+.rakProjectsList {
+    background-color: transparent !important;
+}
+
+.rakProjectsList .sapMListUl {
+    background-color: transparent !important;
+}
+
+/* Project Card */
+.rakProjectCard,
+.rakProjectCard .sapMCLI {
+    background-color: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 8px !important;
+    margin-bottom: 16px !important;
+    padding: 20px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+    transition: all 0.2s ease !important;
+}
+
+.rakProjectCard:hover,
+.rakProjectCard:hover .sapMCLI {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+    border-color: #c1272d !important;
+}
+
+/* Project Title */
+.rakProjectTitle,
+.rakProjectTitle .sapMTitle {
+    color: #1a1a1a !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    margin-bottom: 12px !important;
+}
+
+/* Project Description */
+.rakProjectDescription,
+.rakProjectDescription .sapMText {
+    color: #666666 !important;
+    font-size: 14px !important;
+    font-style: italic !important;
+}
+
+/* Project Info Section */
+.rakProjectInfo {
+    padding-left: 20px !important;
+    border-left: 1px solid #e0e0e0 !important;
+}
+
+/* Project Labels */
+.rakProjectLabel,
+.rakProjectLabel .sapMText {
+    color: #666666 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+}
+
+/* Project Values */
+.rakProjectValue,
+.rakProjectValue .sapMText {
+    color: #1a1a1a !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+/* ========================================
+   RESPONSIVE - MY PROJECTS
+   ======================================== */
+
+/* Tablet */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+    .rakProjectSearch {
+        max-width: 350px !important;
+    }
+    
+    .rakProjectInfo {
+        padding-left: 15px !important;
+    }
+    
+    .rakProjectsToolbar {
+        padding: 0 20px 25px 20px !important;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .rakProjectsHeader {
+        padding: 20px 15px 15px 15px !important;
+    }
+    
+    .rakProjectsMainTitle {
+        font-size: 24px !important;
+    }
+    
+    .rakProjectsToolbar {
+        flex-direction: column !important;
+        gap: 15px !important;
+        align-items: stretch !important;
+        padding: 0 15px 20px 15px !important;
+    }
+    
+    .rakSearchContainer {
+        width: 100% !important;
+        flex-direction: column !important;
+    }
+    
+    .rakProjectSearch {
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+    
+    .rakRequestProjectButton {
+        width: 100% !important;
+    }
+    
+    .rakProjectCard .sapMFlexBox {
+        flex-direction: column !important;
+    }
+    
+    .rakProjectInfo {
+        width: 100% !important;
+        margin-top: 12px !important;
+        padding-left: 0 !important;
+        padding-top: 12px !important;
+        border-left: none !important;
+        border-top: 1px solid #e0e0e0 !important;
+    }
+    
+    .rakProjectsContent {
+        padding: 15px !important;
+    }
+}
+
+
+/* Dashboard */
+
+/* ========================================
+   DASHBOARD STYLES - FIGMA MATCH
+   ======================================== */
+
+/* Dashboard Content Container */
+.rakDashboardContent {
+    background-color: #f5f5f5 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Dashboard Header */
+.rakDashboardHeader {
+    padding: 30px 24px 20px 24px !important;
+}
+
+.rakDashboardWelcomeLabel {
+    color: #666666 !important;
+    font-size: 14px !important;
+    margin-bottom: 4px !important;
+}
+
+.rakDashboardTitle {
+    color: #1a1a1a !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    margin-bottom: 8px !important;
+}
+
+.rakDashboardSubtitle {
+    color: #666666 !important;
+    font-size: 15px !important;
+}
+
+/* KPI Grid */
+.rakKPIGrid {
+    padding: 0 24px 20px 24px !important;
+}
+
+/* KPI Tiles */
+.rakKPITile {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+    border-left: 4px solid #cccccc !important;
+    min-height: 120px !important;
+}
+
+.rakKPITileGray {
+    border-left-color: #9e9e9e !important;
+}
+
+.rakKPITileRed {
+    border-left-color: #c1272d !important;
+}
+
+.rakKPITileOrange {
+    border-left-color: #E78C07 !important;
+}
+
+.rakKPITileBlue {
+    border-left-color: #0854A0 !important;
+}
+
+.rakKPITitle {
+    color: #1a1a1a !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin-bottom: 12px !important;
+}
+
+.rakKPIValue {
+    color: #1a1a1a !important;
+    font-size: 48px !important;
+    font-weight: 700 !important;
+}
+
+.rakKPIValueCritical {
+    color: #E78C07 !important;
+    font-size: 48px !important;
+    font-weight: 700 !important;
+}
+
+/* Dashboard Main Grid */
+.rakDashboardMainGrid {
+    padding: 0 24px 24px 24px !important;
+}
+
+/* Dashboard Panel */
+.rakDashboardPanel {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+    margin-bottom: 16px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+.rakPanelHeader {
+    margin-bottom: 16px !important;
+}
+
+.rakPanelTitle {
+    color: #1a1a1a !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+}
+
+.rakPanelSubtitle {
+    color: #666666 !important;
+    font-size: 13px !important;
+    margin-top: 4px !important;
+}
+
+.rakViewAllLink {
+    color: #c1272d !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+.rakViewAllLink:hover {
+    text-decoration: underline !important;
+}
+
+/* Quick Actions List */
+.rakQuickActionsList {
+    gap: 8px !important;
+}
+
+.rakQuickActionItem {
+    padding: 12px 8px !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.rakQuickActionItem:last-child {
+    border-bottom: none !important;
+}
+
+.rakQuickActionItem:hover {
+    background-color: #f9f9f9 !important;
+}
+
+.rakQuickActionIconAdd {
+    color: #0854A0 !important;
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+}
+
+.rakQuickActionIconDoc {
+    color: #c1272d !important;
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+}
+
+.rakQuickActionIconEdit {
+    color: #E78C07 !important;
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+}
+
+.rakQuickActionIconDecline {
+    color: #c1272d !important;
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+}
+
+.rakQuickActionIconLoan {
+    color: #0854A0 !important;
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+}
+
+.rakQuickActionText {
+    color: #1a1a1a !important;
+    font-size: 15px !important;
+    flex: 1 !important;
+}
+
+.rakQuickActionArrow {
+    color: #999999 !important;
+    font-size: 0.9rem !important;
+}
+
+/* Services Table */
+.rakServicesTable .sapMListTbl {
+    border: none !important;
+}
+
+.rakServicesTable .sapMListTblHeader {
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* Project Portfolio List */
+.rakProjectPortfolioList {
+    gap: 16px !important;
+    margin-bottom: 16px !important;
+}
+
+.rakProjectPortfolioItem {
+    gap: 12px !important;
+}
+
+.rakProjectColorBar {
+    width: 4px !important;
+    min-height: 60px !important;
+    border-radius: 2px !important;
+}
+
+.rakProjectColorBlue {
+    background-color: #0854A0 !important;
+}
+
+.rakProjectColorOrange {
+    background-color: #E78C07 !important;
+}
+
+.rakProjectColorGreen {
+    background-color: #2B7C2B !important;
+}
+
+.rakProjectPortfolioContent {
+    flex: 1 !important;
+}
+
+.rakProjectName {
+    color: #1a1a1a !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin-bottom: 4px !important;
+}
+
+.rakProjectDesc {
+    color: #666666 !important;
+    font-size: 13px !important;
+    font-style: italic !important;
+}
+
+.rakProjectProgress {
+    width: 100% !important;
+}
+
+/* Project Legend */
+.rakProjectLegend {
+    gap: 20px !important;
+    padding-top: 12px !important;
+    border-top: 1px solid #f0f0f0 !important;
+}
+
+.rakLegendItem {
+    gap: 6px !important;
+}
+
+.rakLegendIcon {
+    font-size: 0.8rem !important;
+}
+
+.rakLegendItem .sapMText {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+/* Notifications List */
+.rakNotificationsList {
+    gap: 12px !important;
+}
+
+.rakNotificationItem {
+    background-color: #fff9e6 !important;
+    border: 1px solid #ffe9a6 !important;
+    border-radius: 6px !important;
+    padding: 12px !important;
+    gap: 12px !important;
+}
+
+.rakNotificationWarning {
+    border-left: 4px solid #E78C07 !important;
+}
+
+.rakNotificationIcon {
+    color: #E78C07 !important;
+    font-size: 1.2rem !important;
+}
+
+.rakNotificationContent {
+    flex: 1 !important;
+}
+
+.rakNotificationTitle {
+    color: #1a1a1a !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    margin-bottom: 4px !important;
+}
+
+.rakNotificationDesc {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+/* ========================================
+   RESPONSIVE - DASHBOARD
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .rakDashboardHeader {
+        padding: 20px 15px 15px 15px !important;
+    }
+    
+    .rakDashboardTitle {
+        font-size: 24px !important;
+    }
+    
+    .rakKPIGrid,
+    .rakDashboardMainGrid {
+        padding: 0 15px 15px 15px !important;
+    }
+    
+    .rakProjectPortfolioItem .sapMFlexBox {
+        flex-wrap: wrap !important;
+    }
+    
+    .rakProjectPortfolioItem .sapUiVBox {
+        width: 100% !important;
+        margin-bottom: 8px !important;
+    }
+}
+
+
+/* ========================================
+   DASHBOARD BOTTOM SECTIONS
+   ======================================== */
+
+/* Bottom Grid */
+.rakDashboardBottomGrid {
+    padding: 0 24px 24px 24px !important;
+}
+
+/* Panel Title Only (no header section) */
+.rakPanelTitleOnly {
+    margin-bottom: 16px !important;
+}
+
+/* Documents List */
+.rakDocumentsList {
+    gap: 12px !important;
+}
+
+.rakDocumentItem {
+    padding: 14px 12px !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.rakDocumentItem:last-child {
+    border-bottom: none !important;
+}
+
+.rakDocumentItem:hover {
+    background-color: #f9f9f9 !important;
+}
+
+.rakDocumentName {
+    color: #1a1a1a !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    margin-bottom: 4px !important;
+}
+
+.rakDocumentProject {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+.rakDocumentDownloadBtn {
+    color: #1a1a1a !important;
+}
+
+.rakDocumentDownloadBtn:hover {
+    background-color: #f0f0f0 !important;
+}
+
+/* Escrow Management List */
+.rakEscrowList {
+    gap: 20px !important;
+}
+
+.rakEscrowItem {
+    padding: 16px 0 !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.rakEscrowItem:last-child {
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+}
+
+.rakEscrowProjectName {
+    color: #1a1a1a !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+.rakEscrowAmount {
+    color: #1a1a1a !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+}
+
+.rakEscrowProgress {
+    margin: 12px 0 8px 0 !important;
+}
+
+.rakEscrowPhase {
+    margin-top: 4px !important;
+}
+
+.rakEscrowPhaseText {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+.rakEscrowCompleteText {
+    color: #666666 !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+}
+
+/* ========================================
+   RESPONSIVE - BOTTOM SECTIONS
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .rakDashboardBottomGrid {
+        padding: 0 15px 15px 15px !important;
+    }
+}
+
+/* end */
+
+/* ========================================
+   MY ACCOUNT PAGE STYLES - COMPLETE
+   ======================================== */
+
+/* ========================================
+   MY ACCOUNT PAGE STYLES - COMPLETE
+   ======================================== */
+
+/* Account Content Container */
+.rakAccountContent {
+    background-color: #f5f5f5 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Account Header */
+.rakAccountHeader {
+    background-color: #f5f5f5 !important;
+    padding: 30px 24px 20px 24px !important;
+}
+
+.rakAccountWelcomeLabel {
+    color: #666666 !important;
+    font-size: 14px !important;
+    margin-bottom: 4px !important;
+}
+
+.rakAccountTitle {
+    color: #1a1a1a !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+}
+
+/* Account Avatar */
+.rakAccountAvatar {
+    width: 120px !important;
+    height: 120px !important;
+    background-color: #d0e8f7 !important;
+    cursor: pointer !important;
+}
+
+.rakAccountAvatar .sapMBtnIcon,
+.rakAccountAvatar .sapUiIcon {
+    color: #0854A0 !important;
+    font-size: 3rem !important;
+}
+
+.rakAccountAvatar:hover {
+    background-color: #c0dff5 !important;
+}
+
+/* Account Main Grid */
+.rakAccountMainGrid {
+    padding: 0 24px 16px 24px !important;
+}
+
+/* Account Panel */
+.rakAccountPanel {
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    padding: 24px !important;
+    margin-bottom: 16px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+.rakAccountLicensePanel {
+    margin: 0 24px 16px 24px !important;
+}
+
+.rakAccountPanelTitle {
+    color: #1a1a1a !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    margin-bottom: 20px !important;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* Account Info Section */
+.rakAccountInfoSection {
+    gap: 20px !important;
+}
+
+.rakAccountInfoItem {
+    gap: 6px !important;
+    margin-bottom: 0 !important;
+}
+
+.rakAccountLabel {
+    color: #666666 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    margin-bottom: 0 !important;
+}
+
+.rakAccountValue {
+    color: #1a1a1a !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+}
+
+/* License Grid */
+.rakLicenseGrid {
+    margin-top: 8px !important;
+}
+
+.rakExpiryAlert {
+    font-size: 1rem !important;
+    margin-left: 8px !important;
+}
+
+/* ========================================
+   SUBMITTED DOCUMENTS TABLE
+   ======================================== */
+
+/* Documents Table Container */
+.rakAccountDocumentsTable {
+    margin-top: 0 !important;
+    width: 100% !important;
+}
+
+/* Table Base */
+.rakAccountDocumentsTable .sapMListTbl {
+    border: none !important;
+    background-color: transparent !important;
+}
+
+.rakAccountDocumentsTable .sapMList {
+    background-color: transparent !important;
+}
+
+/* Table Header Row */
+.rakAccountDocumentsTable .sapMListTblHeader {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+    height: 48px !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblHeaderCell {
+    font-weight: 600 !important;
+    color: #1a1a1a !important;
+    font-size: 15px !important;
+    padding: 14px 16px !important;
+    vertical-align: middle !important;
+    border: none !important;
+}
+
+/* Table Body Rows */
+.rakAccountDocumentsTable .sapMListTblRow {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f5f5f5 !important;
+    min-height: 60px !important;
+    height: auto !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblRow:hover {
+    background-color: #f9f9f9 !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblRow:last-child {
+    border-bottom: none !important;
+}
+
+/* Table Cells */
+.rakAccountDocumentsTable .sapMListTblCell {
+    padding: 16px !important;
+    vertical-align: middle !important;
+    border: none !important;
+    font-size: 15px !important;
+    color: #1a1a1a !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblCell .sapMText {
+    font-size: 15px !important;
+    color: #1a1a1a !important;
+    line-height: 1.5 !important;
+}
+
+/* Status Column Styling */
+.rakAccountDocumentsTable .sapMObjStatus {
+    font-size: 15px !important;
+    font-weight: 500 !important;
+}
+
+.rakAccountDocumentsTable .sapMObjStatusSuccess,
+.rakAccountDocumentsTable .sapMObjStatusSuccess .sapMObjStatusText {
+    color: #2B7C2B !important;
+}
+
+.rakAccountDocumentsTable .sapMObjStatusWarning,
+.rakAccountDocumentsTable .sapMObjStatusWarning .sapMObjStatusText {
+    color: #E78C07 !important;
+}
+
+.rakAccountDocumentsTable .sapMObjStatusError,
+.rakAccountDocumentsTable .sapMObjStatusError .sapMObjStatusText {
+    color: #D04343 !important;
+}
+
+/* Account Actions - WITH TOOLBARSPACER */
+.rakAccountActions {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+}
+
+.rakAccountActionBtn {
+    min-width: 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+    padding: 0 !important;
+    border-radius: 4px !important;
+    margin: 0 !important;
+}
+
+.rakAccountActionBtn.sapMBtn {
+    min-width: 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+}
+
+.rakAccountActionBtn .sapMBtnInner {
+    min-width: 40px !important;
+    width: 40px !important;
+    height: 40px !important;
+}
+
+.rakAccountActionBtn .sapUiIcon {
+    color: #0854A0 !important;
+    font-size: 1.2rem !important;
+}
+
+.rakAccountActionBtn:hover {
+    background-color: #e8f4fc !important;
+}
+
+.rakAccountActionBtn:hover .sapUiIcon {
+    color: #0640a0 !important;
+}
+
+/* Column Widths - Explicit */
+.rakAccountDocumentsTable .sapMListTblHeader .sapMListTblHeaderCell:nth-child(1),
+.rakAccountDocumentsTable .sapMListTblRow .sapMListTblCell:nth-child(1) {
+    width: 30% !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblHeader .sapMListTblHeaderCell:nth-child(2),
+.rakAccountDocumentsTable .sapMListTblRow .sapMListTblCell:nth-child(2) {
+    width: 20% !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblHeader .sapMListTblHeaderCell:nth-child(3),
+.rakAccountDocumentsTable .sapMListTblRow .sapMListTblCell:nth-child(3) {
+    width: 20% !important;
+}
+
+.rakAccountDocumentsTable .sapMListTblHeader .sapMListTblHeaderCell:nth-child(4),
+.rakAccountDocumentsTable .sapMListTblRow .sapMListTblCell:nth-child(4) {
+    width: 30% !important;
+    text-align: center !important;
+}
+
+/* ========================================
+   RESPONSIVE - MY ACCOUNT
+   ======================================== */
+
+/* Desktop Large (1920px+) */
+@media screen and (min-width: 1920px) {
+    .rakAccountHeader {
+        padding: 40px 40px 25px 40px !important;
+    }
+    
+    .rakAccountTitle {
+        font-size: 36px !important;
+    }
+    
+    .rakAccountAvatar {
+        width: 140px !important;
+        height: 140px !important;
+    }
+    
+    .rakAccountAvatar .sapMBtnIcon,
+    .rakAccountAvatar .sapUiIcon {
+        font-size: 3.5rem !important;
+    }
+    
+    .rakAccountMainGrid {
+        padding: 0 40px 20px 40px !important;
+    }
+    
+    .rakAccountLicensePanel {
+        margin: 0 40px 20px 40px !important;
+    }
+}
+
+/* Tablet (769px - 1024px) */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+    .rakAccountHeader {
+        padding: 25px 20px 18px 20px !important;
+    }
+    
+    .rakAccountTitle {
+        font-size: 28px !important;
+    }
+    
+    .rakAccountMainGrid {
+        padding: 0 20px 16px 20px !important;
+    }
+    
+    .rakAccountLicensePanel {
+        margin: 0 20px 16px 20px !important;
+    }
+    
+    .rakAccountAvatar {
+        width: 100px !important;
+        height: 100px !important;
+    }
+    
+    .rakAccountAvatar .sapMBtnIcon,
+    .rakAccountAvatar .sapUiIcon {
+        font-size: 2.5rem !important;
+    }
+    
+    .rakAccountPanel {
+        padding: 20px !important;
+    }
+    
+    .rakAccountDocumentsTable .sapMListTblHeaderCell,
+    .rakAccountDocumentsTable .sapMListTblCell {
+        padding: 12px !important;
+        font-size: 14px !important;
+    }
+}
+
+/* Mobile (max 768px) */
+@media screen and (max-width: 768px) {
+    .rakAccountHeader {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 20px 15px 15px 15px !important;
+        gap: 20px !important;
+    }
+    
+    .rakAccountTitle {
+        font-size: 24px !important;
+    }
+    
+    .rakAccountAvatar {
+        width: 100px !important;
+        height: 100px !important;
+        order: -1 !important;
+    }
+    
+    .rakAccountAvatar .sapMBtnIcon,
+    .rakAccountAvatar .sapUiIcon {
+        font-size: 2.5rem !important;
+    }
+    
+    .rakAccountMainGrid {
+        padding: 0 15px 15px 15px !important;
+    }
+    
+    .rakAccountLicensePanel {
+        margin: 0 15px 15px 15px !important;
+    }
+    
+    .rakAccountPanel {
+        padding: 20px 16px !important;
+    }
+    
+    .rakLicenseGrid {
+        gap: 16px !important;
+    }
+    
+    .rakAccountDocumentsTable .sapMListTblHeaderCell,
+    .rakAccountDocumentsTable .sapMListTblCell {
+        padding: 12px !important;
+        font-size: 14px !important;
+    }
+    
+    .rakAccountDocumentsTable .sapMListTblRow {
+        min-height: 56px !important;
+    }
+    
+    .rakAccountActionBtn {
+        min-width: 36px !important;
+        width: 36px !important;
+        height: 36px !important;
+    }
+    
+    .rakAccountActionBtn .sapUiIcon {
+        font-size: 1.1rem !important;
+    }
+}
+
+/* Extra Small Mobile (max 480px) */
+@media screen and (max-width: 480px) {
+    .rakAccountTitle {
+        font-size: 22px !important;
+    }
+    
+    .rakAccountWelcomeLabel {
+        font-size: 13px !important;
+    }
+    
+    .rakAccountAvatar {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    
+    .rakAccountAvatar .sapMBtnIcon,
+    .rakAccountAvatar .sapUiIcon {
+        font-size: 2rem !important;
+    }
+    
+    .rakAccountPanelTitle {
+        font-size: 16px !important;
+    }
+    
+    .rakAccountLabel {
+        font-size: 13px !important;
+    }
+    
+    .rakAccountValue {
+        font-size: 14px !important;
+    }
+    
+    .rakAccountInfoItem {
+        gap: 4px !important;
+    }
+    
+    .rakAccountDocumentsTable .sapMListTblHeaderCell,
+    .rakAccountDocumentsTable .sapMListTblCell {
+        padding: 10px 8px !important;
+        font-size: 13px !important;
+    }
+    
+    .rakAccountActionBtn {
+        min-width: 32px !important;
+        width: 32px !important;
+        height: 32px !important;
+    }
+    
+    .rakAccountActionBtn .sapUiIcon {
+        font-size: 1rem !important;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .rakAccountAvatar,
+    .rakAccountActions {
+        display: none !important;
+    }
+    
+    .rakAccountPanel {
+        box-shadow: none !important;
+        border: 1px solid #e0e0e0 !important;
+        page-break-inside: avoid !important;
+    }
+}

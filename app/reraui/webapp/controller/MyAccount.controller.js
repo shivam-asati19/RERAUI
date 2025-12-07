@@ -25,6 +25,21 @@ sap.ui.define([
             var oContext = oEvent.getSource().getBindingContext("developerModel");
             var sDocType = oContext.getProperty("documentType");
             MessageToast.show("Downloading: " + sDocType);
+        },
+
+        // Footer Event Handlers
+        onFooterServiceLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show("Service: " + sText);
+        },
+
+        onFooterChannelIconPress: function(oEvent) {
+            MessageToast.show("Service Channel Selected");
+        },
+
+        onFooterBottomLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show(sText + " - Coming Soon");
         }
     });
 });

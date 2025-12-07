@@ -1,4 +1,36 @@
 {
-
-    
+  "projects": [
+    {
+      "id": "1",
+      "name": "Project A",
+      "description": "Insert Project Description",
+      "registrationId": "RAK-2025-001234",
+      "registrationDate": "January 15, 2025",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Project B",
+      "description": "Insert Project Description",
+      "registrationId": "RAK-2025-001234",
+      "registrationDate": "January 15, 2025",
+      "status": "Pending"
+    },
+    {
+      "id": "3",
+      "name": "Project C",
+      "description": "Insert Project Description",
+      "registrationId": "RAK-2025-001234",
+      "registrationDate": "January 15, 2025",
+      "status": "Completed"
+    },
+    {
+      "id": "4",
+      "name": "Project D",
+      "description": "Insert Project Description",
+      "registrationId": "RAK-2025-001234",
+      "registrationDate": "January 15, 2025",
+      "status": "Active"
+    }
+  ]
 }

@@ -1,13 +1,103 @@
 <mvc:View
     controllerName="reraui.controller.MyProjects"
+    displayBlock="true"
+    height="100%"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <Page id="myProjectsPage" title="My Projects" showHeader="false">
-        <content>
-            <VBox class="sapUiSmallMargin">
-                <Title text="My Projects" level="H2"/>
-                <Text text="Project list coming soon..."/>
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    
+    <VBox height="100%" width="100%">
+        <ScrollContainer height="100%" width="100%" vertical="true" horizontal="false">
+            
+            <!-- Header Section - No White Background -->
+            <VBox class="rakProjectsHeader">
+                <VBox class="sapUiSmallMargin">
+                    <Label text="Welcome to" class="rakWelcomeLabel"/>
+                    <Title text="My Projects" level="H2" class="rakProjectsMainTitle"/>
+                    <Text text="All your submissions in one place—simple, clear, and always up to date" class="rakProjectsSubtitle"/>
+                </VBox>
             </VBox>
-        </content>
-    </Page>
+
+            <!-- Search Bar and Actions Section -->
+            <HBox 
+                justifyContent="SpaceBetween" 
+                alignItems="Center" 
+                width="100%" 
+                class="rakProjectsToolbar">
+                
+                <!-- Left: Search and Filter -->
+                <HBox alignItems="Center" class="rakSearchContainer">
+                    <SearchField 
+                        placeholder="Search"
+                        width="400px"
+                        search="onSearch"
+                        class="rakProjectSearch"/>
+                    <Button 
+                        text="Filter"
+                        icon="sap-icon://filter"
+                        type="Transparent"
+                        press="onFilterPress"
+                        iconFirst="false"
+                        class="rakFilterButton"/>
+                </HBox>
+                
+                <!-- Right: Request New Project Button -->
+                <Button 
+                    text="Request New Project"
+                    icon="sap-icon://add"
+                    type="Emphasized"
+                    press="onRequestNewProject"
+                    class="rakRequestProjectButton"/>
+            </HBox>
+
+            <!-- Projects List Container -->
+            <VBox class="rakProjectsContent">
+                <List 
+                    id="projectsList"
+                    items="{projectModel>/projects}"
+                    mode="None"
+                    class="rakProjectsList">
+                    <CustomListItem class="rakProjectCard">
+                        <VBox width="100%" class="sapUiSmallMargin">
+                            <!-- Project Title -->
+                            <Title 
+                                text="{projectModel>name}" 
+                                level="H4" 
+                                class="rakProjectTitle"/>
+                            
+                            <!-- Project Details Grid -->
+                            <HBox 
+                                justifyContent="SpaceBetween" 
+                                width="100%" 
+                                class="sapUiTinyMarginTop">
+                                
+                                <!-- Left Column -->
+                                <VBox width="50%">
+                                    <Text 
+                                        text="{projectModel>description}" 
+                                        class="rakProjectDescription"/>
+                                </VBox>
+                                
+                                <!-- Right Column -->
+                                <VBox width="45%" class="rakProjectInfo">
+                                    <HBox justifyContent="SpaceBetween">
+                                        <Text text="Registration ID" class="rakProjectLabel"/>
+                                        <Text text="{projectModel>registrationId}" class="rakProjectValue"/>
+                                    </HBox>
+                                    <HBox justifyContent="SpaceBetween" class="sapUiTinyMarginTop">
+                                        <Text text="Registration Date" class="rakProjectLabel"/>
+                                        <Text text="{projectModel>registrationDate}" class="rakProjectValue"/>
+                                    </HBox>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </CustomListItem>
+                </List>
+            </VBox>
+            
+            <!-- Footer -->
+            <core:Fragment fragmentName="reraui.fragment.AppFooter" type="XML" />
+            
+        </ScrollContainer>
+    </VBox>
 </mvc:View>

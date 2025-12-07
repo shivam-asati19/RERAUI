@@ -1,0 +1,615 @@
+/* ========================================
+   RAK MUNICIPALITY - FOOTER STYLES
+   100% FIGMA MATCH - Government Application
+   ======================================== */
+
+/* ========================================
+   CRITICAL FIX - IMAGE VISIBILITY
+   ======================================== */
+
+/* Force ALL images visible */
+.rakFooter img,
+.rakFooter .sapMImg,
+.rakFooter .sapMImage,
+img[src*="Rak-digital-logo"],
+img[src*="RakFooterdesign"],
+img[aria-hidden="true"] {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 1000 !important;
+}
+
+/* Logo specific */
+.rakLogoImage {
+    display: block !important;
+    visibility: visible !important;
+    width: 150px !important;
+    height: auto !important;
+    min-height: 40px !important;
+}
+
+/* Skyline specific */
+.rakSkylineImage {
+    display: block !important;
+    visibility: visible !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100px !important;
+    max-height: 250px !important;
+}
+
+/* Override aria-hidden */
+.rakFooter img[aria-hidden="true"],
+.rakFooter .sapMImg[aria-hidden="true"] {
+    display: block !important;
+    visibility: visible !important;
+}
+
+/* ========================================
+   FOOTER STYLES - 100% FIGMA MATCH
+   ======================================== */
+
+/* Main Footer Container */
+.rakFooter {
+    width: 100% !important;
+    background-color: #ffffff;
+    margin-top: auto;
+    flex-shrink: 0 !important;
+    position: relative;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Top Red Border */
+.rakFooterTopBorder {
+    width: 100%;
+    height: 3px;
+    background-color: #c1272d;
+    flex-shrink: 0;
+}
+
+/* Footer Content Section - EXACT FIGMA LAYOUT */
+.rakFooterContent {
+    padding: 50px 80px 30px 80px !important;
+    background-color: #ffffff;
+    width: 100%;
+    min-height: 280px !important;
+    box-sizing: border-box;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 60px !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+}
+
+/* Individual Footer Sections */
+.rakFooterSection {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Section 1: Logo Section (LEFT) */
+.rakFooterLogoSection {
+    flex: 0 0 auto !important;
+    min-width: 150px !important;
+    max-width: 150px !important;
+    margin-right: 40px !important;
+}
+
+/* Section 2 & 3: Services Columns (MIDDLE) */
+.rakFooterServicesLeft,
+.rakFooterServicesRight {
+    flex: 1 1 auto !important;
+    min-width: 200px !important;
+    max-width: 280px !important;
+}
+
+/* Align both service columns to same baseline */
+.rakFooterServicesLeft {
+    margin-right: 40px !important;
+}
+
+/* Section 4: Service Channels (RIGHT) - CRITICAL ALIGNMENT */
+.rakFooterChannelsSection {
+    flex: 0 0 auto !important;
+    min-width: 240px !important;
+    max-width: 240px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    margin-left: auto !important;
+}
+
+/* Footer Section Title - EXACT MATCH */
+.rakFooterSectionTitle {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #3d4f5c !important;
+    margin-bottom: 25px !important;
+    font-family: 'Arial', sans-serif !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+}
+
+.rakFooterSectionTitleHidden {
+    font-size: 20px !important;
+    margin-bottom: 25px !important;
+    height: 28px;
+    visibility: hidden;
+    line-height: 1.4 !important;
+}
+
+/* Services List */
+.rakServicesList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Footer Links - EXACT STYLING */
+.rakFooterLink {
+    color: #5d6f7f !important;
+    font-size: 15px !important;
+    text-decoration: none !important;
+    line-height: 1.6 !important;
+    transition: color 0.3s ease;
+    font-family: 'Arial', sans-serif !important;
+    white-space: nowrap !important;
+}
+
+.rakFooterLink:hover {
+    color: #c1272d !important;
+    text-decoration: none !important;
+}
+
+/* Service Channels - ALIGNED TO RIGHT */
+.rakServiceChannels {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 15px !important;
+    margin-top: 10px !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+}
+
+/* Channel Icons - EXACT SIZE */
+.rakChannelIcon {
+    width: 65px !important;
+    height: 65px !important;
+    border: 2px solid #3d4f5c;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+    flex-shrink: 0 !important;
+}
+
+.rakChannelIcon:hover {
+    border-color: #c1272d;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(193, 39, 45, 0.25);
+}
+
+.rakChannelIcon .sapUiIcon {
+    font-size: 2rem !important;
+    color: #3d4f5c !important;
+}
+
+.rakChannelIcon:hover .sapUiIcon {
+    color: #c1272d !important;
+}
+
+/* Skyline Wrapper - PERFECT FIT */
+.rakSkylineWrapper {
+    width: 100% !important;
+    background-color: #ffffff;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    min-height: 150px !important;
+    flex-shrink: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Footer Bottom Bar - CENTERED CONTENT */
+.rakFooterBottomBar {
+    background-color: #c1272d !important;
+    padding: 16px 20px !important;
+    width: 100% !important;
+    min-height: 50px !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+}
+
+/* Bottom Links - CENTERED & PROPER SPACING */
+.rakBottomLink {
+    color: #ffffff !important;
+    font-size: 14px !important;
+    text-decoration: none !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+    transition: opacity 0.3s ease;
+    font-family: 'Arial', sans-serif !important;
+    white-space: nowrap !important;
+    line-height: 1 !important;
+}
+
+.rakBottomLink:hover {
+    opacity: 0.85;
+    text-decoration: none !important;
+}
+
+/* Bottom Separators - VERTICAL BARS */
+.rakBottomSeparator {
+    color: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+    user-select: none !important;
+}
+
+/* ========================================
+   FORCE VISIBILITY
+   ======================================== */
+
+.rakFooter,
+.rakFooter *:not(.rakFooterSectionTitleHidden),
+.rakFooterContent,
+.rakFooterLogoSection,
+.rakSkylineWrapper,
+.rakFooterBottomBar {
+    visibility: visible !important;
+}
+
+.rakFooterContent,
+.rakServiceChannels,
+.rakFooterBottomBar {
+    flex-direction: row !important;
+}
+
+/* ========================================
+   DESKTOP LAYOUT - FORCE FIGMA MATCH
+   ======================================== */
+
+@media screen and (min-width: 769px) {
+    .rakFooterContent {
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        gap: 60px !important;
+    }
+    
+    .rakFooterLogoSection {
+        flex: 0 0 auto !important;
+        max-width: 150px !important;
+    }
+    
+    .rakFooterServicesLeft,
+    .rakFooterServicesRight {
+        flex: 1 1 auto !important;
+        max-width: 280px !important;
+    }
+    
+    .rakFooterChannelsSection {
+        flex: 0 0 auto !important;
+        max-width: 240px !important;
+        align-items: flex-end !important;
+        margin-left: auto !important;
+    }
+    
+    .rakServiceChannels {
+        flex-direction: row !important;
+        justify-content: flex-end !important;
+        gap: 15px !important;
+    }
+    
+    .rakFooterBottomBar {
+        justify-content: center !important;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+    .rakFooterContent {
+        padding: 40px 50px 25px 50px !important;
+        gap: 40px !important;
+    }
+    
+    .rakFooterLogoSection {
+        max-width: 130px !important;
+    }
+    
+    .rakLogoImage {
+        width: 130px !important;
+    }
+    
+    .rakChannelIcon {
+        width: 60px !important;
+        height: 60px !important;
+    }
+    
+    .rakChannelIcon .sapUiIcon {
+        font-size: 1.8rem !important;
+    }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+
+@media screen and (max-width: 768px) {
+    .rakFooterContent {
+        flex-direction: column !important;
+        padding: 30px 20px 20px 20px !important;
+        gap: 30px !important;
+    }
+    
+    .rakFooterSection {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+    
+    .rakFooterLogoSection,
+    .rakFooterServicesLeft,
+    .rakFooterServicesRight,
+    .rakFooterChannelsSection {
+        flex: 1 1 auto !important;
+        max-width: 100% !important;
+    }
+    
+    .rakFooterChannelsSection {
+        align-items: flex-start !important;
+    }
+    
+    .rakServiceChannels {
+        justify-content: flex-start !important;
+    }
+    
+    .rakFooterBottomBar {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        padding: 14px 15px !important;
+    }
+    
+    .rakBottomLink {
+        padding: 0 8px !important;
+        font-size: 13px !important;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+.rakFooterLink:focus,
+.rakBottomLink:focus,
+.rakChannelIcon:focus {
+    outline: 2px solid #c1272d;
+    outline-offset: 2px;
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+
+@media print {
+    .rakFooter {
+        page-break-inside: avoid;
+    }
+    
+    .rakFooterBottomBar {
+        background-color: #c1272d !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+
+
+/* ========================================
+   HEADER STYLES - LARGER LOGO
+   ======================================== */
+
+/* Main Header Container - Increased Height */
+.rakApplicationHeader {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #d9d9d9 !important;
+    padding: 8px 30px !important;
+    min-height: 75px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Government Logo - Left - LARGER */
+.rakGovLogo {
+    height: 65px !important;
+    width: auto !important;
+    max-width: 220px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+/* Right Section Container */
+.rakHeaderRightSection {
+    gap: 20px !important;
+    align-items: center !important;
+    display: flex !important;
+    flex-direction: row !important;
+}
+
+/* Language Link */
+.rakLanguageLink {
+    font-size: 16px !important;
+    color: #1a1a1a !important;
+    font-weight: 400 !important;
+    text-decoration: none !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+}
+
+.rakLanguageLink:hover {
+    color: #c1272d !important;
+    text-decoration: none !important;
+}
+
+/* Header Separator */
+.rakHeaderSeparator {
+    font-size: 16px !important;
+    color: #cccccc !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+/* User Profile Container */
+.rakUserProfileContainer {
+    gap: 8px !important;
+    align-items: center !important;
+    cursor: pointer !important;
+    padding: 4px 0 !important;
+}
+
+.rakUserProfileContainer:hover .rakUserName,
+.rakUserProfileContainer:hover .rakUserIcon {
+    color: #c1272d !important;
+}
+
+/* User Icon */
+.rakUserIcon {
+    font-size: 1.25rem !important;
+    color: #1a1a1a !important;
+}
+
+/* User Name Text */
+.rakUserName {
+    font-size: 16px !important;
+    color: #1a1a1a !important;
+    font-weight: 400 !important;
+    white-space: nowrap !important;
+}
+
+/* User Dropdown Arrow */
+.rakUserDropdownIcon {
+    font-size: 0.75rem !important;
+    color: #666666 !important;
+    cursor: pointer !important;
+}
+
+/* RAK Digital Logo - Right - LARGER */
+.rakDigitalHeaderLogo {
+    height: 50px !important;
+    width: auto !important;
+    max-width: 130px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+/* ========================================
+   RESPONSIVE - HEADER
+   ======================================== */
+
+/* Desktop Large (1920px+) - Even Bigger Logo */
+@media screen and (min-width: 1920px) {
+    .rakGovLogo {
+        height: 75px !important;
+        max-width: 250px !important;
+    }
+    
+    .rakDigitalHeaderLogo {
+        height: 55px !important;
+        max-width: 140px !important;
+    }
+    
+    .rakApplicationHeader {
+        min-height: 85px !important;
+        padding: 10px 40px !important;
+    }
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+    .rakApplicationHeader {
+        padding: 8px 20px !important;
+        min-height: 70px !important;
+    }
+    
+    .rakGovLogo {
+        height: 60px !important;
+        max-width: 200px !important;
+    }
+    
+    .rakDigitalHeaderLogo {
+        height: 45px !important;
+        max-width: 120px !important;
+    }
+    
+    .rakHeaderRightSection {
+        gap: 15px !important;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .rakApplicationHeader {
+        padding: 6px 15px !important;
+        min-height: 60px !important;
+    }
+    
+    .rakGovLogo {
+        height: 50px !important;
+        max-width: 160px !important;
+    }
+    
+    .rakDigitalHeaderLogo {
+        height: 40px !important;
+        max-width: 110px !important;
+    }
+    
+    .rakHeaderRightSection {
+        gap: 10px !important;
+    }
+    
+    .rakUserName {
+        font-size: 14px !important;
+    }
+    
+    .rakLanguageLink {
+        font-size: 14px !important;
+    }
+    
+    .rakHeaderSeparator {
+        font-size: 14px !important;
+    }
+}
+
+/* Extra Small Mobile */
+@media screen and (max-width: 480px) {
+    .rakGovLogo {
+        height: 45px !important;
+        max-width: 140px !important;
+    }
+    
+    .rakUserName {
+        display: none !important;
+    }
+    
+    .rakLanguageLink {
+        font-size: 13px !important;
+    }
+}

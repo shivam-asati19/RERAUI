@@ -99,6 +99,9 @@
       "css": [
         {
           "uri": "css/style.css"
+        },
+        {
+            "uri": "css/footer.css"
         }
       ]
     },

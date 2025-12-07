@@ -3,21 +3,57 @@
     xmlns:m="sap.m"
     xmlns:core="sap.ui.core">
     
-    <ToolHeader id="shellHeader">
-        <m:Button 
-            id="sideNavigationToggleButton" 
-            icon="sap-icon://menu2" 
-            type="Transparent"
-            press="toggleSideNavigation"
-            tooltip="Toggle Side Navigation" />
-        <m:ToolbarSpacer id="toolbarSpacer" />
-        <m:Title id="shellHeaderTitle" text="RERA RAK Application" level="H4" />
+    <ToolHeader id="shellHeader" class="rakApplicationHeader">
+        <!-- Left Section: Government Logo - LARGER -->
+        <m:Image 
+            src="./images/raklogo.png"
+            height="65px"
+            width="auto"
+            class="rakGovLogo"
+            alt="Government of Ras Al Khaimah"
+            densityAware="false"
+            decorative="false"/>
+        
         <m:ToolbarSpacer />
-        <m:Button 
-            id="userButton" 
-            icon="sap-icon://account" 
-            type="Transparent"
-            tooltip="User Profile" />
+        
+        <!-- Right Section: Language, User Info, and RAK Digital Logo -->
+        <m:HBox alignItems="Center" justifyContent="End" class="rakHeaderRightSection">
+            <!-- Language Switcher -->
+            <m:Link 
+                text="العربية"
+                class="rakLanguageLink"
+                press="onLanguageSwitch"/>
+            
+            <!-- Separator -->
+            <m:Text text="|" class="rakHeaderSeparator"/>
+            
+            <!-- User Profile Button with Icon and Text -->
+            <m:HBox alignItems="Center" class="rakUserProfileContainer">
+                <core:Icon 
+                    src="sap-icon://employee" 
+                    class="rakUserIcon"/>
+                <m:Text 
+                    text="Backoffice" 
+                    class="rakUserName"/>
+                <core:Icon 
+                    src="sap-icon://slim-arrow-down" 
+                    class="rakUserDropdownIcon"
+                    press="onUserMenuPress"/>
+            </m:HBox>
+            
+            <!-- Separator -->
+            <m:Text text="|" class="rakHeaderSeparator"/>
+            
+            <!-- RAK Digital Logo -->
+            <m:Image 
+                src="./images/Rak-digital-logo.svg"
+                height="50px"
+                width="auto"
+                class="rakDigitalHeaderLogo"
+                alt="RAK Digital"
+                densityAware="false"
+                decorative="false"/>
+        </m:HBox>
     </ToolHeader>
     
 </core:FragmentDefinition>

@@ -9,198 +9,189 @@
     xmlns:form="sap.ui.layout.form"
     xmlns:core="sap.ui.core">
     
-    <Page id="myAccountPage" showHeader="false" enableScrolling="true">
-        <content>
-            <VBox class="sapUiSmallMargin">
+    <VBox height="100%" width="100%">
+        <ScrollContainer height="100%" width="100%" vertical="true" horizontal="false">
+            <VBox class="rakAccountContent">
                 
-                <!-- Welcome Header with Profile Picture -->
-                <HBox justifyContent="SpaceBetween" alignItems="Center" class="sapUiSmallMarginBottom">
+                <!-- Header Section with Avatar -->
+                <HBox justifyContent="SpaceBetween" alignItems="Center" class="rakAccountHeader">
                     <VBox>
-                        <Label text="Welcome to" class="sapUiTinyMarginBottom"/>
-                        <Title text="My Account, Developer" level="H2"/>
+                        <Label text="Welcome to" class="rakAccountWelcomeLabel"/>
+                        <Title text="My Account, Developer" level="H2" class="rakAccountTitle"/>
                     </VBox>
                     <Avatar
                         src=""
                         displaySize="XL"
                         displayShape="Circle"
+                        backgroundColor="LightBlue"
+                        icon="sap-icon://employee"
+                        class="rakAccountAvatar"
                         press="onAvatarPress"/>
                 </HBox>
 
                 <!-- Two Column Layout for Personal and Company Info -->
-                <l:Grid defaultSpan="XL6 L6 M12 S12" hSpacing="1" class="sapUiMediumMarginTop">
+                <l:Grid defaultSpan="XL6 L6 M12 S12" hSpacing="1" vSpacing="1" class="rakAccountMainGrid">
                     
                     <!-- Personal Information Panel -->
-                    <Panel headerText="Personal Information" class="sapUiResponsiveMargin">
-                        <content>
-                            <form:SimpleForm
-                                editable="false"
-                                layout="ResponsiveGridLayout"
-                                labelSpanXL="4"
-                                labelSpanL="4"
-                                labelSpanM="4"
-                                labelSpanS="12"
-                                emptySpanXL="0"
-                                emptySpanL="0"
-                                emptySpanM="0"
-                                emptySpanS="0"
-                                columnsXL="1"
-                                columnsL="1"
-                                columnsM="1"
-                                class="sapUiSmallMargin">
-                                <form:content>
-                                    <Label text="Full Name"/>
-                                    <Text text="{developerModel>/personalInfo/fullName}"/>
-                                    
-                                    <Label text="Mobile Number"/>
-                                    <Text text="{developerModel>/personalInfo/mobileNumber}"/>
-                                    
-                                    <Label text="Nationality"/>
-                                    <Text text="{developerModel>/personalInfo/nationality}"/>
-                                    
-                                    <Label text="Emirates ID"/>
-                                    <Text text="{developerModel>/personalInfo/emiratesId}"/>
-                                    
-                                    <Label text="Country"/>
-                                    <Text text="{developerModel>/personalInfo/country}"/>
-                                    
-                                    <Label text="City"/>
-                                    <Text text="{developerModel>/personalInfo/city}"/>
-                                    
-                                    <Label text="P.O. Box"/>
-                                    <Text text="{developerModel>/personalInfo/poBox}"/>
-                                </form:content>
-                            </form:SimpleForm>
-                        </content>
-                    </Panel>
+                    <VBox class="rakAccountPanel">
+                        <Title text="Personal Information" level="H5" class="rakAccountPanelTitle"/>
+                        <VBox class="rakAccountInfoSection">
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Full Name:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/fullName}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Mobile Number:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/mobileNumber}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Nationality:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/nationality}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Emirates ID:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/emiratesId}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Country:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/country}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="City:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/city}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="P.O. Box:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/personalInfo/poBox}" class="rakAccountValue"/>
+                            </VBox>
+                        </VBox>
+                    </VBox>
 
                     <!-- Company Details Panel -->
-                    <Panel headerText="Company Details" class="sapUiResponsiveMargin">
-                        <content>
-                            <form:SimpleForm
-                                editable="false"
-                                layout="ResponsiveGridLayout"
-                                labelSpanXL="4"
-                                labelSpanL="4"
-                                labelSpanM="4"
-                                labelSpanS="12"
-                                emptySpanXL="0"
-                                emptySpanL="0"
-                                emptySpanM="0"
-                                emptySpanS="0"
-                                columnsXL="1"
-                                columnsL="1"
-                                columnsM="1"
-                                class="sapUiSmallMargin">
-                                <form:content>
-                                    <Label text="Company Name"/>
-                                    <Text text="{developerModel>/companyDetails/companyName}"/>
-                                    
-                                    <Label text="Branch Address"/>
-                                    <Text text="{developerModel>/companyDetails/branchAddress}"/>
-                                    
-                                    <Label text="Parcel ID"/>
-                                    <Text text="{developerModel>/companyDetails/parcelId}"/>
-                                    
-                                    <Label text="Master Developer"/>
-                                    <Text text="{developerModel>/companyDetails/masterDeveloper}"/>
-                                    
-                                    <Label text="Relationship"/>
-                                    <Text text="{developerModel>/companyDetails/relationship}"/>
-                                </form:content>
-                            </form:SimpleForm>
-                        </content>
-                    </Panel>
+                    <VBox class="rakAccountPanel">
+                        <Title text="Company Details" level="H5" class="rakAccountPanelTitle"/>
+                        <VBox class="rakAccountInfoSection">
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Company Name:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/companyDetails/companyName}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Branch Address:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/companyDetails/branchAddress}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Parcel ID:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/companyDetails/parcelId}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Master Developer:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/companyDetails/masterDeveloper}" class="rakAccountValue"/>
+                            </VBox>
+                            
+                            <VBox class="rakAccountInfoItem">
+                                <Label text="Relationship:" class="rakAccountLabel"/>
+                                <Text text="{developerModel>/companyDetails/relationship}" class="rakAccountValue"/>
+                            </VBox>
+                        </VBox>
+                    </VBox>
                 </l:Grid>
 
-                <!-- License Information Panel -->
-                <Panel headerText="License Information" class="sapUiResponsiveMargin">
-                    <content>
-                        <form:SimpleForm
-                            editable="false"
-                            layout="ResponsiveGridLayout"
-                            labelSpanXL="2"
-                            labelSpanL="3"
-                            labelSpanM="4"
-                            labelSpanS="12"
-                            emptySpanXL="0"
-                            emptySpanL="0"
-                            emptySpanM="0"
-                            emptySpanS="0"
-                            columnsXL="2"
-                            columnsL="2"
-                            columnsM="1"
-                            class="sapUiSmallMargin">
-                            <form:content>
-                                <Label text="License Type"/>
-                                <Text text="{developerModel>/licenseInfo/licenseType}"/>
-                                
-                                <Label text="License Number"/>
-                                <Text text="{developerModel>/licenseInfo/licenseNumber}"/>
-                                
-                                <Label text="Date of Issue"/>
-                                <Text text="{developerModel>/licenseInfo/dateOfIssue}"/>
-                                
-                                <Label text="Expiry Date"/>
-                                <HBox>
-                                    <Text text="{developerModel>/licenseInfo/expiryDate}"/>
-                                    <core:Icon src="sap-icon://alert" color="#D04343" class="sapUiTinyMarginBegin"/>
-                                </HBox>
-                            </form:content>
-                        </form:SimpleForm>
-                    </content>
-                </Panel>
+                <!-- License Information Panel - Full Width -->
+                <VBox class="rakAccountPanel rakAccountLicensePanel">
+                    <Title text="License Information" level="H5" class="rakAccountPanelTitle"/>
+                    <l:Grid defaultSpan="XL3 L3 M6 S12" hSpacing="2" vSpacing="1" class="rakLicenseGrid">
+                        <VBox class="rakAccountInfoItem">
+                            <Label text="License Type:" class="rakAccountLabel"/>
+                            <Text text="{developerModel>/licenseInfo/licenseType}" class="rakAccountValue"/>
+                        </VBox>
+                        
+                        <VBox class="rakAccountInfoItem">
+                            <Label text="License Number:" class="rakAccountLabel"/>
+                            <Text text="{developerModel>/licenseInfo/licenseNumber}" class="rakAccountValue"/>
+                        </VBox>
+                        
+                        <VBox class="rakAccountInfoItem">
+                            <Label text="Date of Issue:" class="rakAccountLabel"/>
+                            <Text text="{developerModel>/licenseInfo/dateOfIssue}" class="rakAccountValue"/>
+                        </VBox>
+                        
+                        <VBox class="rakAccountInfoItem">
+                            <Label text="Expiry Date:" class="rakAccountLabel"/>
+                            <HBox alignItems="Center">
+                                <Text text="{developerModel>/licenseInfo/expiryDate}" class="rakAccountValue"/>
+                                <core:Icon src="sap-icon://alert" color="#D04343" class="rakExpiryAlert"/>
+                            </HBox>
+                        </VBox>
+                    </l:Grid>
+                </VBox>
 
                 <!-- Submitted Documents Panel -->
-                <Panel headerText="Submitted Documents" class="sapUiResponsiveMargin">
-                    <content>
-                        <Table
-                            id="documentsTable"
-                            items="{developerModel>/submittedDocuments}"
-                            mode="None"
-                            growing="true"
-                            growingThreshold="10">
-                            <columns>
-                                <Column width="auto">
-                                    <Text text="Document Type"/>
-                                </Column>
-                                <Column width="auto" demandPopin="true" minScreenWidth="Tablet">
-                                    <Text text="Upload Date"/>
-                                </Column>
-                                <Column width="auto" demandPopin="true" minScreenWidth="Desktop">
-                                    <Text text="Status"/>
-                                </Column>
-                                <Column width="auto" hAlign="Center">
-                                    <Text text="Actions"/>
-                                </Column>
-                            </columns>
-                            <items>
-                                <ColumnListItem>
-                                    <cells>
-                                        <Text text="{developerModel>documentType}"/>
-                                        <Text text="{developerModel>uploadDate}"/>
-                                        <ObjectStatus
-                                            text="{developerModel>status}"
-                                            state="{developerModel>statusState}"/>
-                                        <HBox>
+                <VBox class="rakAccountPanel">
+                    <Title text="Submitted Documents" level="H5" class="rakAccountPanelTitle"/>
+                    <Table
+                        id="documentsTable"
+                        items="{developerModel>/submittedDocuments}"
+                        mode="None"
+                        class="rakAccountDocumentsTable">
+                        <columns>
+                            <Column width="30%">
+                                <Text text="Document Type"/>
+                            </Column>
+                            <Column width="20%" demandPopin="true" minScreenWidth="Tablet">
+                                <Text text="Upload Date"/>
+                            </Column>
+                            <Column width="20%" demandPopin="true" minScreenWidth="Desktop">
+                                <Text text="Status"/>
+                            </Column>
+                            <Column width="30%" hAlign="Center">
+                                <Text text="Actions"/>
+                            </Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem>
+                                <cells>
+                                    <Text text="{developerModel>documentType}"/>
+                                    <Text text="{developerModel>uploadDate}"/>
+                                    <ObjectStatus
+                                        text="{developerModel>status}"
+                                        state="{developerModel>statusState}"/>
+                                    <HBox justifyContent="Center" alignItems="Center" class="rakAccountActions">
+                                        <items>
                                             <Button
                                                 icon="sap-icon://show"
                                                 type="Transparent"
                                                 press="onViewDocument"
-                                                tooltip="View Document"/>
+                                                tooltip="View Document"
+                                                class="rakAccountActionBtn"/>
+                                            <ToolbarSpacer width="32px"/>
                                             <Button
                                                 icon="sap-icon://download"
                                                 type="Transparent"
                                                 press="onDownloadDocument"
-                                                tooltip="Download Document"/>
-                                        </HBox>
-                                    </cells>
-                                </ColumnListItem>
-                            </items>
-                        </Table>
-                    </content>
-                </Panel>
+                                                tooltip="Download Document"
+                                                class="rakAccountActionBtn"/>
+                                        </items>
+                                    </HBox>
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </VBox>
 
             </VBox>
-        </content>
-    </Page>
+            
+            <!-- Footer -->
+            <core:Fragment fragmentName="reraui.fragment.AppFooter" type="XML" />
+            
+        </ScrollContainer>
+    </VBox>
 </mvc:View>

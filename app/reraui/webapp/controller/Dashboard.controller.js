@@ -8,7 +8,6 @@ sap.ui.define([
     return Controller.extend("reraui.controller.Dashboard", {
         
         onInit: function () {
-            // Initialize dashboard model if needed
             var oViewModel = this.getOwnerComponent().getModel("dashboardModel");
             this.getView().setModel(oViewModel, "dashboardModel");
         },
@@ -51,6 +50,21 @@ sap.ui.define([
             var oContext = oItem.getBindingContext("dashboardModel");
             var sDocName = oContext.getProperty("name");
             MessageToast.show("Downloading: " + sDocName);
+        },
+
+        // Footer Event Handlers
+        onFooterServiceLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show("Service: " + sText);
+        },
+
+        onFooterChannelIconPress: function(oEvent) {
+            MessageToast.show("Service Channel Selected");
+        },
+
+        onFooterBottomLinkPress: function(oEvent) {
+            var sText = oEvent.getSource().getText();
+            MessageToast.show(sText + " - Coming Soon");
         }
     });
 });
